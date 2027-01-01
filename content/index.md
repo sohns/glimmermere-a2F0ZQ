@@ -2,16 +2,18 @@
 title: Welcome to Glimmermere
 override-filename: index
 share: true
-"shortRepo:": serena
+"shortRepo:": default
 ---
-Welcome to Serena
+Welcome to Glimmermere
 
-This is your private campaign portal. Anything listed under **Personal Visions & Secrets** is visible only to you.
+Welcome, adventurers! This is our shared campaign archive, world atlas, and quest log.
 
-Personal Visions & Secrets
+Quick Navigation
 
-- [[players/serena/Serena Personal Vision|A Dream of Silver Leaves]]
-
-Shared World Lore
-
+- [[/General Campaign Hub|Campaign Overview & Active Leads]]
 - [[locations/Whispering Woods|The Whispering Woods]]
+
+Table Info
+
+- **Current Location:** Oakhaven
+- **Party Treasury:** 145 gp (Secret: The merchant guild in Oakhaven is quietly tracking the party's spending.)
