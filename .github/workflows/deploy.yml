@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -21,7 +21,16 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # the full history, for created and modified dates
-      - uses: quartz-community/action@v1
+       - uses: quartz-community/action@v1
+        with:
+          configuration: |
+            extends: default
+            plugins:
+              - source: "@quartz-themes/core"
+                enabled: true
+                options:
+                  theme: Nord
+                  mode: dark
 
   deploy:
     needs: build
